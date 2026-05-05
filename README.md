@@ -1,0 +1,2 @@
+# chancletasbeachresort.com
+chancletasbeachresort.com
